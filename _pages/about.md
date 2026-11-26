@@ -3,7 +3,7 @@ layout: about
 title: about
 permalink: /
 subtitle: >
-  B.S. in Computer Science @ <a href="https://shanghai.nyu.edu" target="_blank">NYU Shanghai</a> &nbsp;|&nbsp; Expected May 2027
+  B.S. in Computer Science @ <a href="https://shanghai.nyu.edu" target="_blank">NYU Shanghai</a> &nbsp;|&nbsp; Expected Jan. 2027
 
 profile:
   align: right
@@ -26,7 +26,7 @@ latest_posts:
 
 Hi! I am a senior at NYU Shanghai studying Computer Science (GPA: 3.93/4.0). I'm currently studying away at NYU in New York. I’m especially excited about the vision of enabling AI systems to better understand and interact with the real world, connecting advances in machine learning with applications in perception, reasoning, and intelligent agents.
 
-I am currently working with two advisors. With <a href="https://shanghai.nyu.edu/academics/faculty/directory/shengjie-wang" target="_blank">Shengjie Wang</a>, my work explores methods for improving the efficiency and scalability of large AI systems, including projects on KV cache recomputation (<a href="https://arxiv.org/abs/2603.05353" target="_blank">InfoFlow KV</a><sup>*</sup>, ICML 2026) and submodular context compression (<a href="https://arxiv.org/abs/2510.05130" target="_blank">Sub-CP</a>). With <a href="https://mengyeren.com" target="_blank">Mengye Ren</a>, I am exploring how video generative models can serve as a form of visual memory.
+I am currently working with two advisors. With <a href="https://shanghai.nyu.edu/academics/faculty/directory/shengjie-wang" target="_blank">Shengjie Wang</a>, my work explores methods for improving the efficiency and scalability of large AI systems, including projects on KV cache recomputation (<a href="https://arxiv.org/abs/2603.05353" target="_blank">InfoFlow KV</a><sup>*</sup>, ICML 2026) and submodular context partitioning (<a href="https://arxiv.org/abs/2510.05130" target="_blank">Sub-CP</a>). With <a href="https://mengyeren.com" target="_blank">Mengye Ren</a>, I am exploring how video generative models can serve as a form of visual memory (<i>Dreaming in Weights: Generative Video Memory</i>, first author, under review at CVPR 2027).
 
 My current interests include:
 

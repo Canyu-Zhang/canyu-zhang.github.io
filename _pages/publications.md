@@ -18,15 +18,20 @@ nav_order: 1
 </div>
 
 <div class="pub-entry">
-  <a class="pub-title" href="/projects/3_subcp/">Submodular Context Partitioning and Compression for In-Context Learning</a>
-  <div class="pub-links">[<a href="https://arxiv.org/abs/2510.05130" target="_blank">Paper</a>]</div>
-  <div class="pub-meta">[Preprint] Shaoyi Zheng, <strong>Canyu Zhang</strong>, Tianyi Zhou, Shengjie Wang</div>
+  <span class="pub-title">Dreaming in Weights: Generative Video Memory</span>
+  <div class="pub-meta">[Preprint] <strong>Canyu Zhang</strong>, Ying Wang, Mengye Ren &nbsp;&middot;&nbsp; <em>Under review at CVPR 2027</em></div>
 </div>
 
 <div class="pub-entry">
-  <a class="pub-title" href="/projects/4_sage/">SAGE: Benchmarking and Improving Retrieval for Deep Research Agents</a>
+  <a class="pub-title" href="/projects/3_subcp/">Submodular Context Partitioning for In-Context Learning</a>
+  <div class="pub-links">[<a href="https://arxiv.org/abs/2510.05130" target="_blank">Paper</a>]</div>
+  <div class="pub-meta">[Preprint] Shaoyi Zheng, <strong>Canyu Zhang</strong>, Lilly Kumari, Tianyi Zhou, Shengjie Wang</div>
+</div>
+
+<div class="pub-entry">
+  <a class="pub-title" href="/projects/4_sage/">SAGE: Benchmarking and Improving Scientific Literature Retrieval for Deep Research Agents</a>
   <div class="pub-links">[<a href="https://arxiv.org/abs/2602.05975" target="_blank">Paper</a>]</div>
-  <div class="pub-meta">[Preprint] Tiansheng Hu, Yilun Zhao, <strong>Canyu Zhang</strong>, Arman Cohan, Chen Zhao &nbsp;&middot;&nbsp; <em>Under review at EACL 2027</em></div>
+  <div class="pub-meta">[Preprint] Tiansheng Hu, Yilun Zhao, <strong>Canyu Zhang</strong>, Arman Cohan, Chen Zhao &nbsp;&middot;&nbsp; <em>Under review at ACL Rolling Review</em></div>
 </div>
 
 </div>
@@ -42,7 +47,7 @@ nav_order: 1
   border-bottom: 1px solid var(--global-divider-color, #eee);
 }
 .pub-entry:last-child { border-bottom: none; }
-a.pub-title {
+a.pub-title, span.pub-title {
   display: block;
   font-size: 1.05rem;
   font-weight: 600;

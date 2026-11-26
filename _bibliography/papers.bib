@@ -15,11 +15,23 @@
   selected    = {true}
 }
 
+@article{zhang2026dreaming,
+  abbr        = {Preprint},
+  bibtex_show = {true},
+  title       = {Dreaming in Weights: Generative Video Memory},
+  author      = {Zhang, Canyu and Wang, Ying and Ren, Mengye},
+  journal     = {Under review},
+  year        = {2026},
+  note        = {Under review at CVPR 2027.},
+  abstract    = {We propose generative video memory, a framework that stores visual experiences in the weights of a video generative model. Our training approach enables associative recall of relevant past experiences from textual or partial visual cues, as well as temporal recall of events before or after a given clip. Generative video memory preserves spatial and short-range temporal relationships; on LV-Haystack, a single generated memory clip outperforms the top-ranked caption line by 6--16 points across three VLM judges and comes within 3 points of retrieved real clips.},
+  selected    = {true}
+}
+
 @article{zheng2025subcp,
   abbr        = {Preprint},
   bibtex_show = {true},
-  title       = {Submodular Context Partitioning and Compression for In-Context Learning},
-  author      = {Zheng, Shaoyi and Zhang, Canyu and Zhou, Tianyi and Wang, Shengjie},
+  title       = {Submodular Context Partitioning for In-Context Learning},
+  author      = {Zheng, Shaoyi and Zhang, Canyu and Kumari, Lilly and Zhou, Tianyi and Wang, Shengjie},
   journal     = {arXiv preprint arXiv:2510.05130},
   year        = {2025},
   arxiv       = {2510.05130},
@@ -31,14 +43,14 @@
 @article{hu2026sage,
   abbr        = {Preprint},
   bibtex_show = {true},
-  title       = {{SAGE}: Benchmarking and Improving Retrieval for Deep Research Agents},
+  title       = {{SAGE}: Benchmarking and Improving Scientific Literature Retrieval for Deep Research Agents},
   author      = {Hu, Tiansheng and Zhao, Yilun and Zhang, Canyu and Cohan, Arman and Zhao, Chen},
   journal     = {arXiv preprint arXiv:2602.05975},
   year        = {2026},
   arxiv       = {2602.05975},
   html        = {https://arxiv.org/abs/2602.05975},
-  note        = {Under review at EACL 2027.},
-  abstract    = {We introduce SAGE, a benchmark for scientific literature retrieval with 1,200 queries across four domains and a 200K-paper corpus. We evaluate six deep research agents and find BM25 outperforms LLM-based retrievers by ~30%. We propose a corpus-level test-time scaling framework that augments documents with metadata and keywords, yielding +8% and +2% gains on short-form and open-ended questions.},
+  note        = {Under review at ACL Rolling Review.},
+  abstract    = {We introduce SAGE, a benchmark for scientific literature retrieval with 1,200 reasoning-intensive queries across four domains over a 190K-paper corpus. Evaluating seven frontier deep research agents, we find BM25 outperforms embedding-based retrievers by ~8% because agents generate keyword-oriented sub-queries. We propose a query--corpus joint augmentation framework that rewrites agent sub-queries and enriches paper chunks, letting embedding retrievers surpass BM25 by +10.5% EM on short-form and +2.3% weighted recall on open-ended questions.},
   selected    = {true}
 }
 

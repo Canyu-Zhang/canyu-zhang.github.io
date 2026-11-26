@@ -1,11 +1,11 @@
 ---
 layout: page
-title: "SAGE: Benchmarking and Improving Retrieval for Deep Research Agents"
+title: "SAGE: Benchmarking and Improving Scientific Literature Retrieval for Deep Research Agents"
 importance: 3
 category: paper
 ---
 
-**Preprint** &nbsp;|&nbsp; Under review at EACL 2027 &nbsp;|&nbsp; Sep. 2025 – Feb. 2026
+**Preprint** &nbsp;|&nbsp; Under review at ACL Rolling Review &nbsp;|&nbsp; Sep. 2025 – Feb. 2026
 
 *Research assistant. With Prof. Chen Zhao.*
 
@@ -21,6 +21,6 @@ Deep research agents have emerged as powerful systems for addressing complex que
 
 ### Contributions
 
-- Built **SAGE**, a benchmark for reasoning-intensive scientific literature retrieval with **1,200 queries across four domains** and a **200K-paper corpus**, supporting short-form and open-ended questions.
-- Evaluated six deep research agents under both **web search and corpus retrieval settings**, revealing that BM25 outperforms LLM-based retrievers by **~30%** due to keyword-oriented sub-query generation.
-- Proposed a **corpus-level test-time scaling framework** that augments documents with metadata and keywords using LLMs, improving retrieval accuracy by **+8% (short-form)** and **+2% (open-ended)**.
+- Built **SAGE**, a benchmark for reasoning-intensive scientific literature retrieval with **1,200 reasoning-intensive queries across four domains** over a **190K-paper corpus**, supporting short-form and open-ended questions.
+- Evaluated **seven** frontier deep research agents, finding that BM25 outperforms embedding-based retrievers by **~8%** due to keyword-oriented sub-query generation.
+- Proposed a **query–corpus joint augmentation framework** that rewrites agent sub-queries and enriches paper chunks, letting embedding retrievers surpass BM25 by **+10.5% EM** on short-form and **+2.3% weighted recall** on open-ended questions; retriever finetuning adds a further +2% / +0.7%.

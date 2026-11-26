@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "Submodular Context Partitioning and Compression for In-Context Learning"
+title: "Submodular Context Partitioning for In-Context Learning"
 importance: 2
 category: paper
 ---
