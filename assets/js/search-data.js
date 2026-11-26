@@ -426,13 +426,13 @@ ninja.data = [{
           description: "",
           section: "Projects",handler: () => {
               window.location.href = "/projects/2_infoflow_kv/";
-            },},{id: "projects-submodular-context-partitioning-and-compression-for-in-context-learning",
-          title: 'Submodular Context Partitioning and Compression for In-Context Learning',
+            },},{id: "projects-submodular-context-partitioning-for-in-context-learning",
+          title: 'Submodular Context Partitioning for In-Context Learning',
           description: "",
           section: "Projects",handler: () => {
               window.location.href = "/projects/3_subcp/";
-            },},{id: "projects-sage-benchmarking-and-improving-retrieval-for-deep-research-agents",
-          title: 'SAGE: Benchmarking and Improving Retrieval for Deep Research Agents',
+            },},{id: "projects-sage-benchmarking-and-improving-scientific-literature-retrieval-for-deep-research-agents",
+          title: 'SAGE: Benchmarking and Improving Scientific Literature Retrieval for Deep Research Agents',
           description: "",
           section: "Projects",handler: () => {
               window.location.href = "/projects/4_sage/";
